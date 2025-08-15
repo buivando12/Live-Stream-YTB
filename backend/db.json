@@ -1,0 +1,57 @@
+{
+  "media": [
+    {
+      "id": "vid-1",
+      "name": "Video thiên nhiên thư giãn",
+      "type": "video",
+      "sourceUrl": "/opt/vps-streamer/media/nature_relax.mp4",
+      "size": "N/A",
+      "duration": "N/A",
+      "videoPurpose": "playlist"
+    },
+    {
+      "id": "vid-2",
+      "name": "Video nền lofi",
+      "type": "video",
+      "sourceUrl": "/opt/vps-streamer/media/lofi_background.mp4",
+      "size": "N/A",
+      "duration": "N/A",
+      "videoPurpose": "background"
+    },
+    {
+      "id": "aud-1",
+      "name": "Nhạc lofi không lời",
+      "type": "audio",
+      "sourceUrl": "/opt/vps-streamer/media/lofi_music.mp3",
+      "size": "N/A",
+      "duration": "N/A"
+    },
+    {
+      "id": "aud-2",
+      "name": "Tiếng mưa rơi thư giãn",
+      "type": "audio",
+      "sourceUrl": "/opt/vps-streamer/media/rain_sounds.mp3",
+      "size": "N/A",
+      "duration": "N/A"
+    }
+  ],
+  "streams": [
+    {
+      "id": "stream-1",
+      "name": "Luồng Lofi 24/7",
+      "status": "OFFLINE",
+      "rtmpUrl": "rtmp://a.rtmp.youtube.com/live2",
+      "streamKey": "",
+      "videoPlaylist": [],
+      "audioPlaylist": [
+        "aud-1",
+        "aud-2"
+      ],
+      "currentVideoId": null,
+      "currentAudioId": null,
+      "streamMode": "audio_with_bg",
+      "backgroundVideoId": "vid-2",
+      "loop": true
+    }
+  ]
+}

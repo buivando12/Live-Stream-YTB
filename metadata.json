@@ -1,0 +1,5 @@
+{
+  "name": "Multi-Stream Controller Hub",
+  "description": "A dashboard to control multiple 24/7 livestreams with a central media library for videos and audio.",
+  "requestFramePermissions": []
+}
